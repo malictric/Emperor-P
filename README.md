@@ -24,6 +24,8 @@ Dokumentasi uji simulasi "Simple Series Circuit With LED"
   <p>Hasil uji simulasi rangkaian di software Proteus 8 Professional</p>
 </div>
 
+- File Simulasi: [Emperor_P_Project.pdsprj](Emperor_P_Project.pdsprj)
+
 ## Tujuan
 
 Mendokumentasikan uji simulasi projek rangkaian elektronika
